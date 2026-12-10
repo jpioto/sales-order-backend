@@ -1,11 +1,19 @@
-GET http://localhost:4004/odata/v4/main/SalesOrderHeaders
+@localhost=localhost:4004/odata/v4/main
+
+GET http://{{localhost}}/SalesOrderHeaders
 Content-Type: application/json
 
 ###
 
-POST http://localhost:4004/odata/v4/main/SalesOrderHeaders
+POST http://{{localhost}}/SalesOrderHeaders
 Content-Type: application/json
 
 {
   "id": "12345"
 }
+
+
+###
+
+DELETE  http://{{localhost}}/SalesOrderHeaders(id="12345")
+Content-Type: application/json
